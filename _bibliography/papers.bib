@@ -5,6 +5,7 @@
 ---
 
 @article{li2026largerbatches,
+  preview = {larger-batches-overview.png},
   abbr = {Tencent HY},
   _bibtex_show = {true},
   title = {When Do Larger Batches Help Scale {LLM} Reinforcement Learning?},
@@ -18,6 +19,7 @@
 }
 
 @article{wang2026shor,
+  preview = {quantum-posterior-measurements.png},
   abbr = {arXiv},
   _bibtex_show = {true},
   title = {Information-Optimal Quantum Measurements: Posterior Algebra and the Limits of Orthogonal Readout},
@@ -30,33 +32,8 @@
   tldr = {We prove Shor's orthogonal-measurement conjecture, revealing the structure of information-optimal quantum measurements and advancing quantum information theory.},
   abstract = {When do orthogonal measurements extract all accessible information? We introduce a posterior algebra for full-rank ensembles. Its commutativity determines whether an information bound is attained; its joint eigenspaces then classify optimal finite-outcome measurements. For two states, we constructively prove Shor's conjecture in finite dimension, including singular states. Orthogonal measurements can fail at fixed guessing error: a discontinuous basis switch forces some qubit pairs to need three outcomes. A Tsallis information score can require three outcomes even without an error constraint.},
 }
-@article{wang2026complementary,
-  abbr = {arXiv},
-  _bibtex_show = {true},
-  title = {Complementary Quantum Correlations Are Universal for Qubits},
-  author = {Wang, Jinbo and Wang, Qihang and Chen, Kun},
-  journal = {arXiv preprint arXiv:2608.04916},
-  year = {2026},
-  html = {https://arxiv.org/abs/2608.04916},
-  additional_info = {, In submission},
-  tldr = {We prove complementary correlation bounds for all two-qubit states, enabling tomography-free certification of quantum resources.},
-  abstract = {Extracting total correlations from a quantum system usually requires reconstructing its state, whereas many experiments access only a few measurement settings. A possible shortcut is to add the mutual informations obtained from complementary measurements; in dimensions above two, however, this procedure can count the same classical correlation twice. We establish that qubits are protected from such overcounting. For every two-qubit state, the correlations observed in two complementary local bases are bounded by the premeasurement quantum mutual information. The proof traces this protection to binary-entropy curvature on the Bloch ball and combines a qubit information-exclusion tradeoff with data processing under local dephasing. Consequently, two correlation tables give a tomography-free lower bound on total correlation. A score above one bit also certifies a quantitative one-way entanglement-distillation rate; when applied to the Choi state of a qubit channel, the same data lower bound its quantum capacity. The theorem therefore identifies both an operational use of complementarity and the trusted two-dimensional setting in which its correlation accounting is valid.},
-}
-
-@article{wang2026counterexamples,
-  abbr = {arXiv},
-  _bibtex_show = {true},
-  title = {When Complementary Measurements Count the Same Classical Bit Twice: Counterexamples to {CQC}, {ECQC}, and Complementarity-Based Certification},
-  author = {Wang, Jinbo and Wang, Qihang and Chen, Kun},
-  journal = {arXiv preprint arXiv:2608.03828},
-  year = {2026},
-  html = {https://arxiv.org/abs/2608.03828},
-  additional_info = {, In submission},
-  tldr = {We expose classical double counting in complementary measurements and disprove CQC, ECQC, and related quantum-correlation certification.},
-  abstract = {Mutually unbiased measurements are commonly expected to expose independent facets of a quantum state: a correlation that is classical in one basis should disappear in a complementary basis. In higher dimensions, however, this intuition becomes particularly subtle because correlations recovered in different settings need not represent different information. To expose this loophole, we propose a two-branch classical null test: before the setting is chosen, a shared bit selects one of two orthogonal product preparations, producing a rank-two classical--classical state, and the candidate protocol then runs unchanged. Different settings can read the same bit through different outcome patterns. This two-branch classical architecture disproves the complementary-quantum correlation (CQC) conjecture in every dimension $d\geq3$. A distinct rank-two classical--classical state disproves its complete-basis extension (ECQC) at $d=7$, with an overrun that grows without bound along prime dimensions. Its qutrit CQC instance also gives classical false positives for a proposed quantum-correlation measure and a proposed one-sided semi-device-independent steering criterion, and refutes a conditional-probability conjecture. The failures identify the missing requirement: information read in different settings must be nonredundant. In experiments and applications, the same low-overhead architecture can serve as a calibration test before a multibasis score is assigned quantum meaning.},
-}
-
 @inproceedings{wang2026more,
+  preview = {moa-activation-comparison.png},
   abbr = {NeurIPS},
   _bibtex_show = {true},
   title={More Expressive Feedforward Layers: Part I. Token-Adaptive Mixing of Activations},
@@ -72,6 +49,7 @@
 
 
 @article{huang2026stabilizing,
+  preview = {gradloc-overview.png},
   abbr = {Tencent HY},
   _bibtex_show = {true},
   title = {Stabilizing {RLVR} via Token-level Gradient Diagnosis and Layerwise Clipping},
@@ -86,6 +64,7 @@
 }
 
 @inproceedings{li2026scaling,
+  preview = {signsgd-data-scaling.png},
   abbr = {NeurIPS Spotlight},
   _bibtex_show = {true},
   title = {When and How {SignSGD} Outperforms {SGD}: A Functional Scaling Law Perspective},
@@ -99,6 +78,7 @@
   abstract = {Despite their widespread use in deep learning, the mechanisms underlying the effectiveness of adaptive gradient methods in large-scale training remain poorly understood. In this work, we provide a scaling-law analysis of SignSGD, a minimal yet expressive optimizer that captures the core coordinate-wise adaptivity shared by more sophisticated adaptive methods. We consider feature-space linear regression with power-law spectra, which allows us to precisely characterize the training dynamics of SignSGD. Specifically, we derive explicit scaling laws for SignSGD that accurately describe the loss dynamics. By further analyzing the data-limited regime, we characterize the phase diagram of SignSGD training and quantify the superiority of SignSGD in data scaling. We also show that SignSGD admits a substantially larger critical batch size than SGD, which gives SignSGD more benefits from large-batch training. Finally, we systematically validate our theoretical predictions through large-scale LLM pre-training experiments, demonstrating that the scaling laws uncovered here extend beyond the controlled model and are predictive of practical training behavior.},
 }
 @inproceedings{anonymous2026swemutation,
+  preview = {swe-mutation-framework.png},
   abbr = {ACL Findings},
   _bibtex_show = {true},
   title={{SWE}-Mutation: Can {LLM}s Generate Reliable Test Suites in Software Engineering?},
@@ -111,6 +91,7 @@
 }
 
 @inproceedings{wang2026fastcatch,
+  preview = {fast-catch-up-effect.png},
   abbr = {ICLR},
   conference_year = {2026},
   _bibtex_show = {true},
@@ -130,6 +111,7 @@ extensive LLM pretraining experiments—covering both Dense and MoE architecture
 % right, 2025 accepted, 2026 conference
 
 @article{zhou2026how,
+  preview = {local-landscape-evolution.png},
   abbr = {arXiv},
   title={How Does Local Landscape Geometry Evolve in Language Model Pre-Training?},
   author={Zhou*, Zhanpeng and Sun*, Yuhan and Li, Bingrui and Wang, Jinbo and Wu, Huaijin and Wu, Lei and Yan, Junchi},
@@ -142,6 +124,7 @@ extensive LLM pretraining experiments—covering both Dense and MoE architecture
 }
 
 @inproceedings{wang2026gradpower,
+  preview = {gradpower-moe-scaling.png},
   abbr = {ICML},
   conference_year = {2026},
   _bibtex_show = {true},
@@ -159,6 +142,7 @@ The most pronounced gains are observed when training modern mixture-of-experts m
 % right, 2025 accepted, 2026 conference
 
 @inproceedings{wang2025sharpness,
+  preview = {transformer-sharpness-disparity.png},
   abbr = {ICML},
   _bibtex_show = {true},
   title = {The Sharpness Disparity Principle in Transformers for Accelerating Language Model Pre-Training},
@@ -176,6 +160,7 @@ Finally, we incorporate Blockwise LR into Adam-mini (Zhang et al., 2024), a rece
 }
 
 @inproceedings{wang2024improving,
+  preview = {ire-flat-minima.png},
   abbr = {NeurIPS},
   _bibtex_show = {true},
   title = {Improving Generalization and Convergence by Enhancing Implicit Regularization},
@@ -191,6 +176,7 @@ Surprisingly, IRE also  achieves a $2\times$ *speed-up* compared to AdamW in the
 }
 
 @article{yang2024memory3,
+  preview = {memory3-architecture.png},
   abbr = {JML},
   _bibtex_show = {true},
   title = {Memory{³}: Language Modeling with Explicit Memory},
@@ -205,6 +191,7 @@ Surprisingly, IRE also  achieves a $2\times$ *speed-up* compared to AdamW in the
 }
 
 @inproceedings{min2023exploring,
+  preview = {asr-llm-methodology.png},
   abbr = {ICONIP},
   _bibtex_show = {true},
   title = {Exploring the Integration of Large Language Models into Automatic Speech Recognition Systems: An Empirical Study},
