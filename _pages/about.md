@@ -42,8 +42,7 @@ Hi! My name is <span style='font-weight: bolder;'>Wang</span> Jinbo (王锦波 i
           class="fa-solid fa-circle-info ml-1"
           data-toggle="popover"
           data-placement="top"
-          data-html="true"
-          data-content="I perfer using eastern naming convention, family name Wang before given name Jinbo. However, I still use western convention <code>Jinbo Wang</code> when necessary, such as in publish."
+          data-content="Wang is my family name and Jinbo is my given name. I prefer Wang Jinbo, but I publish as Jinbo Wang."
         >
 </i>
 
