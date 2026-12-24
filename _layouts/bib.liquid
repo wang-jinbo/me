@@ -200,22 +200,31 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
-      {% if page.permalink == '/publications/' and entry.conference_year and entry.conference_year != entry.year %}
-        <span class="publication-year-wrapper">
-          <button
-            type="button"
-            class="publication-year-info"
-            aria-label="About the publication year of {{ entry.title | escape }}"
-            aria-expanded="false"
-            aria-controls="publication-year-{{ entry.key }}-note"
-          >
-            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-          </button>
-          <span id="publication-year-{{ entry.key }}-note" class="publication-year-note" role="note" hidden>
+      {% if page.permalink == '/publications/' %}
+        {% capture publication_note %}
+          {% if entry.conference_year and entry.conference_year != entry.year %}
             This work was completed in {{ entry.year }} and formally published in {{ entry.abbr }}
             {{ entry.conference_year }}.
+          {% endif %}
+          {{ entry.ai_disclosure | escape }}
+        {% endcapture %}
+        {% assign publication_note = publication_note | strip %}
+        {% if publication_note != empty %}
+          <span class="publication-year-wrapper">
+            <button
+              type="button"
+              class="publication-year-info"
+              aria-label="{% if entry.ai_disclosure %}AI disclosure for{% else %}About the publication year of{% endif %} {{ entry.title | escape }}"
+              aria-expanded="false"
+              aria-controls="publication-year-{{ entry.key }}-note"
+            >
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+            </button>
+            <span id="publication-year-{{ entry.key }}-note" class="publication-year-note" role="note" hidden>
+              {{ publication_note }}
+            </span>
           </span>
-        </span>
+        {% endif %}
       {% endif %}
     </div>
     <div class="periodical">

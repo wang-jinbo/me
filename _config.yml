@@ -12,7 +12,7 @@ contact_note: >
 description: >
   Ph.D. candidate in Computational Mathematics at Peking University. Research on LLM optimization and scaling laws.
 footer_text: ""
-content_updated_on: "2026-12-13"
+content_updated_on: "2026-12-24"
 keywords: LLM, pre-training, post-training, deep learning theory, scaling laws
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: "Giovanna.jpeg" # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -388,6 +388,7 @@ filtered_bibtex_keywords:
     tldr,
     wechat,
     conference_year,
+    ai_disclosure,
     additional_info,
     altmetric,
     annotation,
