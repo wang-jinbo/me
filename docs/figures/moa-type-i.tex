@@ -1,0 +1,15 @@
+% From the repository root:
+% pdflatex -output-directory=/tmp docs/figures/moa-type-i.tex
+% pdftoppm -singlefile -png -scale-to 1800 /tmp/moa-type-i.pdf assets/img/publication_preview/moa-type-i
+% NeurIPS 2026, Type-I FFN, LA, and MoA, equations (1), (3), and (7).
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\begin{document}
+\(\begin{gathered}
+  f_{\mathrm{FFN}}(x) = W_2\,\sigma(W_1 x) \\[2pt]
+  \downarrow \\[2pt]
+  f_{\mathrm{LA}}(x) = W_2\biggl(\sum_{k=1}^{|\mathcal K_F|} \alpha_k\,\sigma_k(W_1 x)\biggr) \\[2pt]
+  \downarrow \\[2pt]
+  f_{\mathrm{MoA}}(x) = W_2\biggl(\sum_{k=1}^{|\mathcal K_F|} \pi_k(x)\,\sigma_k(W_1 x)\biggr)
+\end{gathered}\)
+\end{document}

@@ -10,9 +10,9 @@
     "figure": "S0.F1"
   },
   "li2026scaling": {
-    "preview": "signsgd-data-scaling.png",
-    "source": "https://arxiv.org/html/2611.16560",
-    "figure": "S0.F1"
+    "preview": "signsgd-regimes.png",
+    "source": "https://openreview.net/forum?id=g7xKEe1njs",
+    "figure": "Page 8, one-dimensional dynamics: linear region, saturation region, and burn-in"
   },
   "wang2026fastcatch": {
     "preview": "fast-catch-up-effect.png",
@@ -20,9 +20,9 @@
     "figure": "S1.F1"
   },
   "wang2026gradpower": {
-    "preview": "gradpower-moe-scaling.png",
-    "source": "https://arxiv.org/html/2505.24275",
-    "figure": "S1.F1"
+    "preview": "gradpower-algorithm.png",
+    "source": "https://proceedings.mlr.press/v306/wang26is.html",
+    "figure": "Page 3, Algorithm 1: AdamWPower"
   },
   "zhou2026how": {
     "preview": "local-landscape-evolution.png",
@@ -40,14 +40,14 @@
     "figure": "F1"
   },
   "wang2026more": {
-    "preview": "moa-activation-comparison.png",
-    "source": "https://arxiv.org/abs/2605.26647",
-    "figure": "Figure 1: validation loss of fixed activations, learnable activations, and MoA"
+    "preview": "moa-type-i.png",
+    "source": "https://openreview.net/forum?id=55epurix4x",
+    "figure": "Type-I FFN, LA, and MoA from equations (1), (3), and (7), drawn in docs/figures/moa-type-i.tex"
   },
   "wang2025sharpness": {
-    "preview": "transformer-sharpness-disparity.png",
+    "preview": "sharpness-distributions.png",
     "source": "https://proceedings.mlr.press/v267/wang25dl.html",
-    "figure": "Figure 1 (left): sharpness disparity across Transformer blocks"
+    "figure": "Page 4, Figure 2 (right): sharpness distributions across GPT-2 blocks"
   },
   "anonymous2026swemutation": {
     "preview": "swe-mutation-framework.png",

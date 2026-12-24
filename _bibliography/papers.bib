@@ -34,14 +34,14 @@
   abstract = {When do orthogonal measurements extract all accessible information? We introduce a posterior algebra for full-rank ensembles. Its commutativity determines whether an information bound is attained; its joint eigenspaces then classify optimal finite-outcome measurements. For two states, we constructively prove Shor's conjecture in finite dimension, including singular states. Orthogonal measurements can fail at fixed guessing error: a discontinuous basis switch forces some qubit pairs to need three outcomes. A Tsallis information score can require three outcomes even without an error constraint.},
 }
 @inproceedings{wang2026more,
-  preview = {moa-activation-comparison.png},
+  preview = {moa-type-i.png},
   abbr = {NeurIPS},
   _bibtex_show = {true},
   title={More Expressive Feedforward Layers: Part I. Token-Adaptive Mixing of Activations},
   author={Wang*, Mingze and Wang*, Jinbo and Xia, Yikuan and Shen, Kai and Zhong, Shu},
   booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
   year={2026},
-  html = {https://arxiv.org/abs/2605.26647},
+  html = {https://openreview.net/forum?id=55epurix4x},
   poster = {posters/moa-poster.pdf},
   additional_info = {, Bytedance Seed},
   tldr = {We propose Token-Adaptive Mixing, an architectural enhancement for feedforward layers that adaptively mixes activations based on token characteristics, improving expressiveness and performance in language models.},
@@ -65,7 +65,7 @@
 }
 
 @inproceedings{li2026scaling,
-  preview = {signsgd-data-scaling.png},
+  preview = {signsgd-regimes.png},
   abbr = {NeurIPS Spotlight},
   _bibtex_show = {true},
   title = {When and How {SignSGD} Outperforms {SGD}: A Functional Scaling Law Perspective},
@@ -125,7 +125,7 @@ extensive LLM pretraining experiments—covering both Dense and MoE architecture
 }
 
 @inproceedings{wang2026gradpower,
-  preview = {gradpower-moe-scaling.png},
+  preview = {gradpower-algorithm.png},
   abbr = {ICML},
   conference_year = {2026},
   _bibtex_show = {true},
@@ -133,7 +133,7 @@ extensive LLM pretraining experiments—covering both Dense and MoE architecture
   author = {Wang*, Jinbo and Wang*, Mingze and Zhang, Jiaqi and Wang, Wei and Pei, Peng and Cai, Xunliang and E, Weinan and Wu, Lei},
   booktitle = {International Conference on Machine Learning (ICML)},
   year = {2025},
-  html = {https://openreview.net/forum?id=I9pDKCWYXk},
+  html = {https://proceedings.mlr.press/v306/wang26is.html},
   tldr = {We propose GradPower, a lightweight sign-power gradient transformation, to accelerate LLM pre-training.},
   selected = {false},
   abstract = {We propose **GradPower**, a lightweight gradient-transformation technique for accelerating language model pre-training. Given a gradient vector $\boldsymbol{g}=(g\_{i})\_{i}$, GradPower first applies the elementwise `sign-power` transformation: $ \varphi_p(\boldsymbol{g}) = \left({\rm sign}(g\_i)|g\_i|^p\right)\_{i} $ for a fixed $p\gt;0$, and then feeds the transformed gradient  into a base optimizer. Notably, GradPower requires only a **single-line code change** and no modifications to the base optimizer’s internal logic, including the hyperparameters.
@@ -143,7 +143,7 @@ The most pronounced gains are observed when training modern mixture-of-experts m
 % right, 2025 accepted, 2026 conference
 
 @inproceedings{wang2025sharpness,
-  preview = {transformer-sharpness-disparity.png},
+  preview = {sharpness-distributions.png},
   abbr = {ICML},
   _bibtex_show = {true},
   title = {The Sharpness Disparity Principle in Transformers for Accelerating Language Model Pre-Training},
@@ -168,7 +168,7 @@ Finally, we incorporate Blockwise LR into Adam-mini (Zhang et al., 2024), a rece
   author = {Wang, Mingze and Wang, Jinbo and He, Haotian and Wang, Zilin and Huang, Guanhua and Xiong, Feiyu and Li, Zhiyu and E, Weinan and Wu, Lei},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year = {2024},
-  html = {https://doi.org/10.52202/079017-3770},
+  html = {https://proceedings.neurips.cc/paper_files/paper/2024/hash/d712c8625fd97424c9744019b28dca21-Abstract-Conference.html},
   selected = {true},
   tldr = {Our algorithm enhances implicit regularization to reach flatter minima faster, improving generalization while maintaining stable optimization across vision and LLM setups.},
   abstract = {In this work, we propose an Implicit Regularization Enhancement (IRE) framework to accelerate the discovery of flat solutions in deep learning, thereby improving generalization and convergence.
@@ -184,7 +184,7 @@ Surprisingly, IRE also  achieves a $2\times$ *speed-up* compared to AdamW in the
   author = {Yang, Hongkang and Lin, Zehao and Wang, Wenjin and Wu, Hao and Li, Zhiyu and Tang, Bo and Wei, Wenqiang and Wang, Jinbo and Tang, Zeyun and Song, Shichao and Xi, Chenyang and Yu, Yu and Chen, Kai and Xiong, Feiyu and Tang, Linpeng and E, Weinan},
   journal = {Journal of Machine Learning},
   year = {2024},
-  html = {https://arxiv.org/pdf/2407.01178},
+  html = {https://www.global-sci.com/jml/article/view/13203},
   _selected = {true},
   wechat ={https://mp.weixin.qq.com/s/w2eaoHjOK9mgGb7FAqpH8w},
   tldr = {We propose Memory³: Externalizes knowledge into explicit memory, reducing reliance on parameters and improving efficiency toward separating reasoning vs. memory in language modeling.},
