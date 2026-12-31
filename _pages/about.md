@@ -48,7 +48,7 @@ Hi! My name is <span style='font-weight: bolder;'>Wang</span> Jinbo (王锦波 i
 
 I am a final-year Ph.D. candidate in Computational Mathematics at [School of Mathematical Sciences](https://www.math.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/), very fortunate to be co-advised by [Prof. Weinan E](https://web.math.princeton.edu/~weinan/) since 2022 and [Prof. Lei Wu](https://leiwu0.github.io/) since 2025.
 
-My experience spans research and internships at [Citadel Securities](https://www.citadelsecurities.com/), [Tencent Hunyuan](https://hy.tencent.com/), [Meituan LongCat](https://longcat.ai/), and [IAAR Shanghai (now MemTensor)](https://memtensor.com/).
+My experience spans research and internships at [Citadel Securities](https://www.citadelsecurities.com/), [Tencent Hy](https://hy.tencent.ai/), [Meituan LongCat](https://longcat.ai/), and [IAAR Shanghai (now MemTensor)](https://memtensor.com/).
 
 My current research focuses on two directions:
 
